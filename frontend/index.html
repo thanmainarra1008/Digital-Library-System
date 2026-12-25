@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Digital Library System</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><p>SOFTWARE ENGINEERING · PBL</p><h1>Digital Library System</h1><span>Search the catalogue and manage library loans</span></header>
+<main>
+  <section class="toolbar"><h2>Book catalogue</h2><input id="search" placeholder="Search title or author"><button id="find">Search</button></section>
+  <p id="message" role="status"></p><section id="books" class="grid"></section>
+  <section class="panel"><h2>Borrow a book</h2>
+    <p>For this classroom prototype, enter a Member ID that exists in the MEMBER table.</p>
+    <label>Member ID <input id="memberId" type="number" min="1" placeholder="e.g. 1"></label>
+    <p id="borrowHelp">Choose a book above, then borrow it.</p>
+  </section>
+</main><footer>SE PBL · Digital Library System</footer><script src="/app.js"></script>
+</body></html>
